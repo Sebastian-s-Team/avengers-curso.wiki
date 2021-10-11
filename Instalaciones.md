@@ -8,3 +8,6 @@ o
 yarn install
 ```
 3. Ejecutar ```npm start```
+
+### Para mayor información:
+Escribame Aquí
